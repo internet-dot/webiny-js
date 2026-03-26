@@ -20859,15 +20859,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-standard@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "eslint-plugin-standard@npm:5.0.0"
-  peerDependencies:
-    eslint: ">=5.0.0"
-  checksum: 10/f11e6b0a58606347a256d2ab9c63d290ee580389f09cc29f58fbcaf9a588560f5a8043640a2ced63060eab469e2807d5d81f238ca4fc65a945444ebf71296727
-  languageName: node
-  linkType: hard
-
 "eslint-plugin-storybook@npm:^10.3.3":
   version: 10.3.3
   resolution: "eslint-plugin-storybook@npm:10.3.3"
@@ -30535,7 +30526,6 @@ __metadata:
     eslint-plugin-node: "npm:^11.1.0"
     eslint-plugin-promise: "npm:^7.2.1"
     eslint-plugin-react: "npm:^7.37.5"
-    eslint-plugin-standard: "npm:^5.0.0"
     execa: "npm:^5.1.1"
     fast-glob: "npm:^3.3.3"
     folder-hash: "npm:^4.1.2"
