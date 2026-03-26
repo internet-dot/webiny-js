@@ -117,25 +117,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@auth0/auth0-auth-js@npm:1.6.0":
-  version: 1.6.0
-  resolution: "@auth0/auth0-auth-js@npm:1.6.0"
+"@auth0/auth0-auth-js@npm:1.5.0":
+  version: 1.5.0
+  resolution: "@auth0/auth0-auth-js@npm:1.5.0"
   dependencies:
     jose: "npm:^6.0.8"
     openid-client: "npm:^6.8.0"
-  checksum: 10/5b6c1fdb83fe7d27586749908764a5e9b06379608195103019cb92317436c5f54fc396e38c41b70877dea184615b63db490dbaf1879ebd7168c65308937d9cd5
+  checksum: 10/ec296b783a013d56629fc4f087214060b03b2aadc6811bd8bb0bf0b5e73442324578eaa4e8a1519198678cc130db17bc6948cd4302a3b95956d47b4413dad690
   languageName: node
   linkType: hard
 
-"@auth0/auth0-spa-js@npm:^2.18.1":
-  version: 2.18.1
-  resolution: "@auth0/auth0-spa-js@npm:2.18.1"
+"@auth0/auth0-spa-js@npm:2.18.0":
+  version: 2.18.0
+  resolution: "@auth0/auth0-spa-js@npm:2.18.0"
   dependencies:
-    "@auth0/auth0-auth-js": "npm:1.6.0"
+    "@auth0/auth0-auth-js": "npm:1.5.0"
     browser-tabs-lock: "npm:1.3.0"
     dpop: "npm:2.1.1"
     es-cookie: "npm:1.3.2"
-  checksum: 10/cbbf1147b52b4c85b90e286a3089af50f86d10896e9f13913be1bf6e9156f2dffbce4bbb25d745c6a2756659a641324c8b02a3e99a107262f77fdab9f9cafd5d
+  checksum: 10/3deea91845064d89e5a8851ebd0c441bb3791873dea62c016d28325050d0b302b7b1862940b4bbb2d5441501d9a2eeb0f959450641229a149ad0c292bacba271
   languageName: node
   linkType: hard
 
@@ -13107,6 +13107,7 @@ __metadata:
     "@webiny/handler-aws": "npm:0.0.0"
     "@webiny/handler-graphql": "npm:0.0.0"
     "@webiny/plugins": "npm:0.0.0"
+    "@webiny/tasks": "npm:0.0.0"
     "@webiny/utils": "npm:0.0.0"
     "@webiny/validation": "npm:0.0.0"
     exifreader: "npm:^4.37.0"
@@ -14528,7 +14529,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@webiny/auth0@workspace:packages/auth0"
   dependencies:
-    "@auth0/auth0-spa-js": "npm:^2.18.1"
+    "@auth0/auth0-spa-js": "npm:2.18.0"
     "@types/jsonwebtoken": "npm:^9.0.10"
     "@types/jwk-to-pem": "npm:^2.0.3"
     "@webiny/admin-ui": "npm:0.0.0"
