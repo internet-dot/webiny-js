@@ -1,6 +1,4 @@
 import React from "react";
-// @ts-expect-error
-import dataURLtoBlob from "dataurl-to-blob";
 import { ImageEditorDialog } from "~/components/ImageEditor/ImageEditorDialog.js";
 import { ReactComponent as EditIcon } from "@webiny/icons/edit.svg";
 import {
@@ -98,10 +96,11 @@ export const EditImage = () => {
                 src={state.dataUrl as string}
                 onClose={() => dispatch({ type: "hideImageEditor" })}
                 onAccept={async src => {
-                    const blob = dataURLtoBlob(src);
-                    blob.name = file.name;
-                    blob.key = file.key.split("/").pop();
-                    const newFile = await uploadFile(blob);
+                    const blob = await fetch(src).then(r => r.blob());
+                    const uploadable = new File([blob], file.name, { type: blob.type });
+                    // @ts-expect-error
+                    uploadable.key = file.key.split("/").pop();
+                    const newFile = await uploadFile(uploadable);
 
                     if (newFile) {
                         showSnackbar("A new version of the image has been created!");
